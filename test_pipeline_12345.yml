@@ -1,0 +1,20 @@
+# GitLab CI configuration file
+stages:
+  - test
+
+# Job to run tests
+run_tests:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - # Add your test commands here, for example:
+    # - python -m pytest
+    # - npm test
+    # - ./gradlew test
+    - echo "Tests completed successfully"
+  artifacts:
+    when: always
+    paths:
+      - test-reports/
+    expire_in: 1 week
+  coverage: '/\d+\.\d+\%/'
