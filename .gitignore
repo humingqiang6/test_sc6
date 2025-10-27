@@ -1,1 +1,34 @@
-Nothing to output - the change list contains only a source code file (.scala) and no build artifacts, dependencies, or temp files that need to be ignored.
+```yaml
+# Kubernetes manifests
+*.yaml
+*.yml
+
+# If this is a Kubernetes project with potential build artifacts
+build/
+dist/
+target/
+
+# Common temporary files
+*.tmp
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Dependency/cache directories (if any)
+node_modules/
+__pycache__/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+```
