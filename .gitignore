@@ -1,13 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-find_max
-
 # Temporary files
 *.tmp
-*.txt
+*.temp
+tmp.*
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
