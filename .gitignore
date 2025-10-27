@@ -1,11 +1,14 @@
-```
-# Julia installation
-julia-*/
+```bash
+# Temporary shell scripts
+*.sh~
 
-# Compressed files
-*.tar.gz
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
