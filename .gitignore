@@ -1,1 +1,54 @@
-(nothing)
+```
+# Compiled and build artifacts
+*.plc
+*.o
+*.obj
+*.out
+
+# Dependencies
+*.tar.gz
+*.tar
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
