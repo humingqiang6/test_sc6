@@ -1,13 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-find_max
-
-# Temporary files
-*.tmp
-*.txt
-```
+Nothing to output - the change list contains only a single source file (loop_numbers_1761577727.f90) which is a Fortran source code file, and no build artifacts, dependencies, or temporary files that would require ignoring.
