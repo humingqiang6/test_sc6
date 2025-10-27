@@ -1,1 +1,27 @@
-Nothing to output - the added file 'keras_model_12345.py' is a source code file and should not be ignored.
+```
+# Build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.out
+
+# Dependencies
+.zig-cache/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
