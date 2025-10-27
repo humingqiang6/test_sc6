@@ -1,9 +1,5 @@
-```
-# CI/CD
-*.yml
-!*.yml
-```
+(button_styles_67890.css is a source file, so no ignores needed)
 
-Wait, that's not right - we don't want to ignore all YAML files since the project has .gitlab-ci.yml and test_pipeline_12345.yml as source files. Since these are just config files and no build artifacts or dependencies were detected, the output should be empty.
+```text
 
 ```
