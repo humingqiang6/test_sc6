@@ -2,6 +2,7 @@
 # Compiled and build artifacts
 *.o
 *.obj
+*.mod
 *.out
 build/
 dist/
@@ -10,36 +11,23 @@ dist/
 venv/
 .venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-env.bak/
-venv.bak/
+*.egg-info/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.bak
-*.~*
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-.env.*
-!.env.example
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build systems
-Makefile_cpp_project
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS
+.DS_Store
+Thumbs.db
 ```
