@@ -1,1 +1,39 @@
-Nothing should be ignored based on the provided file changes. The added file `is_even.pl` is a source code file that should be tracked in version control.
+```julia
+# Compiled and build artifacts
+*.ji
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Dependencies
+.julia/
+.julia_scratch/
+.julia_local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
+```
