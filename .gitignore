@@ -1,5 +1,3 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
-```
+Nothing needs to be added to .gitignore for this change list. The added file 'ancestor_relations.pl' is a source code file (.pl extension indicates Perl source code) and should not be ignored.
+
+(empty output)
