@@ -1,15 +1,5 @@
-```yaml
-# Configuration files
-*.yml
-*.yaml
-
-# Ansible specific
-*.retry
-*.log
-
-# Backup and temp files
-*.tmp
-*.bak
-*.swp
-*~
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 ```
