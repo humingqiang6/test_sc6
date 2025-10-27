@@ -1,3 +1,33 @@
-(date-format.pipe.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.ali
+obj/
+*.ali~
+*.out~
 
-(empty — output nothing)
+# Dependencies
+*.gpr
+*.cgpr
+obj/
+lib/
+bin/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+```
