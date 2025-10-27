@@ -1,11 +1,10 @@
 ```
-# Temp files
-*.tmp
-*~
+# Temporary output files
+*.txt
 
-# Build artifacts
-Makefile_*
+# Package files
+*.deb
 
-# Logs
-*.log
+# F# script files (if they are temporary/output)
+*.fsx
 ```
