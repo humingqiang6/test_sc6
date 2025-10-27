@@ -1,11 +1,15 @@
 ```
-# Temp files
-*.tmp
-*~
-
-# Build artifacts
-Makefile_*
-
-# Logs
+# LaTeX build artifacts
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
