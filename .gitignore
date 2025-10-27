@@ -1,11 +1,15 @@
-```
-# Temp files
-*.tmp
-*~
+```yaml
+# Configuration files
+*.yml
+*.yaml
 
-# Build artifacts
-Makefile_*
-
-# Logs
+# Ansible specific
+*.retry
 *.log
+
+# Backup and temp files
+*.tmp
+*.bak
+*.swp
+*~
 ```
