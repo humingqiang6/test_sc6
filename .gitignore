@@ -1,7 +1,26 @@
 ```
-# JSON files that appear to be build artifacts or temporary files
-*.json
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# If this is a specific generated file, we can be more targeted
-4c20e43e38284af7.json
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
