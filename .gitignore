@@ -1,15 +1,13 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
+*.mex*
+*.obj
+*.o
 *.out
 
 # Dependencies
-.nimble/
-nimcache/
+octave-workspace/
+*.mat
 
 # Logs and temp files
 *.log
