@@ -1,7 +1,3 @@
 ```
-# JSON files that appear to be build artifacts or temporary files
-*.json
-
-# If this is a specific generated file, we can be more targeted
-4c20e43e38284af7.json
+*.tex
 ```
