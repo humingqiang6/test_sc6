@@ -1,11 +1,1 @@
-```
-# Julia installation
-julia-*/
-
-# Compressed files
-*.tar.gz
-
-# System files
-.DS_Store
-Thumbs.db
-```
+Nothing should be ignored based on the provided file changes. The added files (`form_handler.php` and `form_handler_suiegkwz6g.php`) appear to be source code files that should be tracked in version control.
