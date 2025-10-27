@@ -1,9 +1,8 @@
 ```
-# CI/CD
-*.yml
-!*.yml
-```
+# Temporary files
+*.tmp
+*.temp
 
-Wait, that's not right - we don't want to ignore all YAML files since the project has .gitlab-ci.yml and test_pipeline_12345.yml as source files. Since these are just config files and no build artifacts or dependencies were detected, the output should be empty.
-
+# Generated files
+*SYmbc5NY*
 ```
