@@ -1,10 +1,12 @@
 ```
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
+
 # Temp files
 *.tmp
-*~
-
-# Build artifacts
-Makefile_*
+*.swp
+*.swo
 
 # Logs
 *.log
