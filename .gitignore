@@ -1,1 +1,33 @@
-(nothing)
+```haskell
+# Compiled and build artifacts
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+dist/
+dist-newstyle/
+cabal/
+.stack-work/
+.cabal-sandbox/
+# Dependencies
+.ghc.environment.*
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# Environment
+.env
+.env.local
+*.env.*
+```
