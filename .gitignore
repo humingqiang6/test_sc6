@@ -1,1 +1,21 @@
-(empty)
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+julia-*/
+*.jl.cov
+*.jl.info
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.julia/
+.repl_history.jl
+```
