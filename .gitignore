@@ -1,5 +1,1 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
-```
+Nothing to output - the added files are both Lua source files (.lua) which should not be ignored according to rule 7, and there are no build artifacts, dependencies, or temporary files in the changes that would require adding ignore rules.
