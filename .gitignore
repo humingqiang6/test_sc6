@@ -1,1 +1,30 @@
-Nothing should be ignored based on the provided file changes. The added file `useCounter7672.jsx` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+*.so
+*.dll
+*.a
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+```
