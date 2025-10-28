@@ -1,36 +1,4 @@
 ```
-# Elixir specific
-*.beam
-*.ez
-ebin/
-_build/
-deps/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-log/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-cover/
-.coverage
-
-# Packages
-*.tar
-*.tar.gz
-*.zip
+# Temporary shell script
+*.sh
 ```
