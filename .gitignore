@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added files (`form_handler.php` and `form_handler_suiegkwz6g.php`) appear to be source code files that should be tracked in version control.
+```
+# Compiled files
+*.nimble
+*.nims
+*.so
+*.o
+*.obj
+
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
