@@ -1,3 +1,53 @@
-```
-5icyxnjyx5.py
+```fsharp
+# Bytecode and compiled files
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Dependency directories
+node_modules/
+.paket/
+packages/
+
+# IDE files
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+*.tmp
+*.temp
 ```
