@@ -1,0 +1,1 @@
+/**\n * HTTP Cloud Function.\n *\n * @param {Object} req Cloud Function request context.\n * @param {Object} res Cloud Function response context.\n */\nexports.helloWorld = (req, res) => {\n  res.status(200).send('Hello from GCF');\n};
