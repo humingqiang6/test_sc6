@@ -1,1 +1,38 @@
-Nothing needs to be added to the .gitignore file based on the provided changes. The only file added is a Lua source file (.lua), which should not be ignored.
+```
+# Executables
+multiplication_table
+multiplication_table_*
+
+# Nim build artifacts
+*.nim.c
+*.nim.cpp
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
