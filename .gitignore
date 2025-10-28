@@ -1,15 +1,1 @@
-```yaml
-# Configuration files
-*.yml
-*.yaml
-
-# Ansible specific
-*.retry
-*.log
-
-# Backup and temp files
-*.tmp
-*.bak
-*.swp
-*~
-```
+Nothing to output - the added file 'focus-input-directive.vue' is a source code file (.vue) and should not be ignored. The change list contains only a source file and no build artifacts, dependencies, or temp files that need to be ignored.
