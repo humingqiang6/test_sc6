@@ -1,10 +1,30 @@
 ```
-*.tmp
-*.temp
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+*.m
+*.mat
+*.fig
+
+# Logs and temp files
 *.log
+*.tmp
 *.swp
-*.swo
-.DS_Store
-Thumbs.db
-tmp.*/
+
+# Editors
+.vscode/
+.idea/
+
+# MATLAB specific
+*.fig
+*.mat
+*.mex*
 ```
