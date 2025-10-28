@@ -1,1 +1,63 @@
-Nothing to output - the added file '1ldjqq79sy.py' is a Python source file and should not be ignored.
+```csharp
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.class
+*.o
+*.obj
+*.out
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dylib
+*.a
+
+# Unity/Mono specific
+*.pidb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.unityproj
+*.meta
+cachefolder/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+coverage/
+htmlcov/
+target/
+.gradle/
+build/
+dist/
+out/
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+```
