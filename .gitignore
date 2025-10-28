@@ -1,5 +1,22 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.fsi
+*.fsx~
+*.fs~
+# Dependencies
+.venv/
+venv/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+*.env.*
+# Editors
+.vscode/
+.idea/
 ```
