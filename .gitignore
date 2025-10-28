@@ -1,63 +1,47 @@
-```csharp
+```
 # Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.class
+*.pyc
+__pycache__/
 *.o
 *.obj
+*.class
+*.dll
+*.so
+*.exe
 *.out
-*.pdb
-*.ilk
-*.exp
-*.lib
-*.dylib
-*.a
-
-# Unity/Mono specific
-*.pidb
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-*.unityproj
-*.meta
-cachefolder/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-*.egg-info/
-.Python
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-coverage/
-htmlcov/
-target/
-.gradle/
-build/
-dist/
-out/
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Environment
 .env
 .env.local
 .env.*
-!.env.example
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
