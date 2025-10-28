@@ -1,11 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-tmp.*
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Temporary/Generated Docker Compose files
+docker-compose-*.yml
 ```
