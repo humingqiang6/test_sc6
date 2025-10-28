@@ -1,45 +1,54 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-build/
-dist/
+# GraphQL files
+*.graphql
 
 # Dependencies
+node_modules/
+
+# Compiled/Generated files
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Build directories
+dist/
+build/
+target/
+
+# Virtual environments
 venv/
 .venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-env.bak/
-venv.bak/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.bak
-*.~*
-.DS_Store
-Thumbs.db
-
-# Environment
 .env
 .env.local
-.env.*
-!.env.example
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Build systems
-Makefile_cpp_project
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
