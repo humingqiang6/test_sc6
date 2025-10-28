@@ -1,8 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-
-# Generated files
-*SYmbc5NY*
+# Compiled and build artifacts
+*.css
 ```
