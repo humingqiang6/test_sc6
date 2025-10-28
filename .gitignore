@@ -1,54 +1,42 @@
 ```
-# Docker-related
-*.dockerignore
-.dockerenv
-
-# Environment
-.env
-.env.local
-.env.*
+# Build artifacts
+*.mk
+build_*.mk
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
+# Dependencies
+node_modules/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/modules/
+venv/
+__pycache__/
+.mypy_cache/
 .pytest_cache/
-.hypothesis/
-.DS_Store
-
-# Build artifacts
 dist/
 build/
-*.egg
-*.egg-info/
-.installed.cfg
-*.egg-info/
-*.so
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
