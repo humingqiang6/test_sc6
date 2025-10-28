@@ -1,25 +1,20 @@
 ```
-# PHP compiled files
-*.php~
-
-# Temporary files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+__pycache__/
+*.pyc
+# Logs and temp files
 *.tmp
-*.swp
-
-# Logs
 *.log
-
-# Environment files
+*.swp
+# Editors
+.vscode/
+.idea/
+# Environment
 .env
 .env.local
 *.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swo
-
-# Backup files
-*~
-.#*
 ```
