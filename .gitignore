@@ -1,13 +1,1 @@
-```bash
-# Temporary shell scripts
-*.sh~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing to output - the added file 'sumFunction_12345.js' is a source code file and should not be ignored.
