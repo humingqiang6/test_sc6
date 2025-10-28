@@ -1,25 +1,10 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.obj
-*.o
-*.out
-
-# Dependencies
-octave-workspace/
-*.mat
-
 # Logs and temp files
+*.txt
 *.log
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Shell script artifacts
+*.sh.swp
+*.sh~
 ```
