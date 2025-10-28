@@ -1,37 +1,14 @@
 ```
-# Dart/Flutter build artifacts
-.dart_tool/
-.packages
-build/
-*.g.dart
+# Temporary/Generated YAML files
+*.yaml
+*.yml
 
-# Dependencies
-pubspec.lock
+# Backup/config files
+*~
+*.bak
+*.backup
 
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-*.coverage
-htmlcov/
-
-# Temporary files
-*.tmp
-*.temp
 ```
