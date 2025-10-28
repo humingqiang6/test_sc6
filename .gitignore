@@ -1,25 +1,5 @@
 ```
-# PHP compiled files
-*.php~
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swo
-
-# Backup files
-*~
-.#*
+# Deployment files
+*k8s-deployment*.yaml
+*nodejs-app-deployment*.yaml
 ```
