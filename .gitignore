@@ -1,4 +1,13 @@
 ```
-# PowerShell related
-*.ps1
+# Configuration and service files
+k8s-service-*.yaml
+service-config-*.yaml
+
+# Environment and temporary files
+.env
+.env.local
+*.tmp
+
+# Logs
+*.log
 ```
