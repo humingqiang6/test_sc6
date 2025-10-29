@@ -1,4 +1,21 @@
 ```
-node_modules/
-package-lock.json
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Temp filename
+temp_filename.txt
 ```
