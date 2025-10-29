@@ -1,4 +1,4 @@
 ```
-# Temporary shell script
-*.sh
+# CI/CD
+.github/
 ```
