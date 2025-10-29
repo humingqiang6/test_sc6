@@ -1,1 +1,19 @@
-Nothing to output - the change list contains only a README file (source/config file) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled files
+*.csproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+[Thumbs.db]
+*.tmp
+*.log
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+```
