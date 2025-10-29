@@ -1,0 +1,22 @@
+---
+# Ansible task to copy a file with a random name
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy file and give it a random name
+      copy:
+        src: /workspace/ansible_tasks/source_file.txt
+        dest: "/workspace/ansible_tasks/copied_file_{{ ansible_date_time.iso8601_micro }}.txt"
+      delegate_to: localhost
+
+# Alternative task using set_fact to create a more truly random name
+- name: Copy file with more random name
+  hosts: localhost
+  vars:
+    random_string: "{{ lookup('password', '/dev/null chars=ascii_lowercase length=10') }}"
+  tasks:
+    - name: Copy file with random name using random string
+      copy:
+        src: /workspace/ansible_tasks/source_file.txt
+        dest: "/workspace/ansible_tasks/copied_file_{{ random_string }}.txt"
+      delegate_to: localhost
