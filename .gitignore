@@ -1,17 +1,17 @@
 ```
-# Compiled and build artifacts
+# Zig build artifacts
+zig-cache/
+zig-out/
 *.o
 *.obj
-*.hi
-*.chi
-*.chs
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
-node_modules/
+zig-*/
 
 # Logs and temp files
 *.log
