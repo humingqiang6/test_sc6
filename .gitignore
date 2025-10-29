@@ -1,1 +1,34 @@
-Nothing to output - the added file is a source code file (.cpp) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+*.zip
+*.tar.gz
+*.tgz
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# R-specific
+.Rhistory
+.RData
+.Rproj.user/
+```
