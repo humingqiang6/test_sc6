@@ -1,25 +1,25 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.out
+# Backup files
+*.bak
 
-# Dependencies
-.julia/
-.zig/
-
-# Logs and temp files
-*.log
+# Temporary and generated files
 *.tmp
 *.swp
+*.swo
 
-# Editors
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
