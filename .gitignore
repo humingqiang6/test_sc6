@@ -1,4 +1,3 @@
-```
-# Configuration files
-*.toml
-```
+(dot_product_subroutine.f is a source file, so no .gitignore rules needed)
+
+(empty output)
