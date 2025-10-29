@@ -1,25 +1,42 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.class
 *.o
 *.obj
 *.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-.julia/
-.zig/
+target/
+lib_managed/
+project/
+*.lock
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build tools
+.mypy_cache/
+.pytest_cache/
 ```
