@@ -1,1 +1,27 @@
-Nothing to ignore - the added file 'RandomActivity.kt' is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Erlang/OTP specific ignores
+*.beam
+*.app
+*.app.src
+ebin/
+*.dump
+erl_crash.dump
+*.save
+
+# Dependencies
+rebar3/
+_rebuild/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
