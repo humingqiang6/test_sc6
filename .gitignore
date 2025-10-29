@@ -1,1 +1,50 @@
-Nothing should be ignored based on the provided file changes. The added file `ViewController_12345.swift` is a source code file that should be tracked in version control.
+```fsharp
+# Compiled and build artifacts
+*.fsi
+*.fsx~
+*.fs~
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.dylib
+*.class
+
+# Dependencies
+paket-files/
+packages/
+bin/
+obj/
+out/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+```
