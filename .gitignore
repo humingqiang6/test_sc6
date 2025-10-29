@@ -1,4 +1,1 @@
-```
-# Temp files
-temp_*.ml
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a Swift source file. Output nothing.
