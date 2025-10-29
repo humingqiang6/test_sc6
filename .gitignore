@@ -1,3 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'ancestor_relations.pl' is a source code file (.pl extension indicates Perl source code) and should not be ignored.
-
-(empty output)
+Nothing should be ignored based on the provided file changes. The only added file is `ToastActivity.kt`, which is a Kotlin source code file and should not be ignored.
