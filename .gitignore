@@ -1,4 +1,4 @@
 ```
-# Temporary shell script
-*.sh
+# Compiled and build artifacts
+*.pp
 ```
