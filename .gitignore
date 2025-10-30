@@ -1,15 +1,6 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.out
-
-# Dependencies
-.nimble/
-nimcache/
+*.ex~
 
 # Logs and temp files
 *.log
@@ -23,5 +14,5 @@ nimcache/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 ```
