@@ -1,4 +1,53 @@
 ```
-# Compiled files
-*.cs
+# Compiled and build artifacts
+*.hi
+*.o
+dist/
+build/
+cabal-dist/
+.stack-work/
+
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Haskell-specific
+.hie
+*.dyn_o
+*.dyn_hi
+*.prof
+*.v1hi
+*.tix
+*.mix
+*.p.prof
+*.s
+*.hc
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+*.eventlog
+*.raw-s
+*.s
+*.hi-boot
+*.dump-*
+
+
 ```
