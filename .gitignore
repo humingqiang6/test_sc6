@@ -1,1 +1,27 @@
-Nothing to ignore - the change list contains only a single source code file (.lua) without any build artifacts, dependencies, or temporary files.
+```
+# Build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.out
+
+# Dependencies
+.zig-cache/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
