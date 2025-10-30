@@ -1,1 +1,4 @@
-Nothing to ignore - the added file 'add_function.asm' is a source code file that should be tracked in version control.
+```
+# Temporary swap files
+swap_result_*.txt
+```
