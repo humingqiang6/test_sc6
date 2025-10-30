@@ -1,4 +1,1 @@
-```
-# PowerShell session files
-*.ps1
-```
+Nothing should be ignored in this case, as only a Python source file (.py) was added and there are no build artifacts, dependencies, or temporary files in the changes.
