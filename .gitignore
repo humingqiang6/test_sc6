@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing to ignore - the added file 'hello.adb' is a source code file (.adb is an Ada source file) and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
