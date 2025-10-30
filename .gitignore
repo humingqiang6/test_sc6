@@ -1,12 +1,36 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
+# Compiled and build artifacts
+*.solc
+*.bin
+*.abi
+*.json
 
-# Shell script artifacts
-*.sh.swp
-*.sh.swo
+# Dependencies
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Build directories
+build/
+dist/
+target/
 ```
