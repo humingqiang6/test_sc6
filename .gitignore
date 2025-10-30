@@ -1,5 +1,16 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
-```
+# Shell script specific ignores
+*.sh.swp
+*.sh.swo
+
+# General temp files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
