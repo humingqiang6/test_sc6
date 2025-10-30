@@ -1,1 +1,38 @@
-Nothing should be ignored based on the provided file changes. The added file `keras_model_12345.py` is a source code file that should be tracked in version control.
+```
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+*.Rproj
+.Rprofile
+.Renviron
+.Rbuildignore
+.Rinstignore
+# Compiled/Binary files
+*.so
+*.dll
+*.dylib
+*.o
+*.obj
+*.a
+# Dependencies
+lib/
+library/
+# Build artifacts
+dist/
+build/
+# Editor/IDE files
+.Rproj.user/
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+# Logs
+*.log
+# Environment
+.Renviron
+```
