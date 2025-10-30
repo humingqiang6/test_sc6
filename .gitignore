@@ -1,13 +1,27 @@
 ```
-# Log files
-*.log
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
 
-# Temporary files
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Error reports and parser files
-error_report_*.txt
-log_parser.pl
-log_stats_*.pl
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
