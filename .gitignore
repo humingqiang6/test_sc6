@@ -1,44 +1,8 @@
-```gitignore
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv*/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-*.pot
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-.egg-info/
-.eggs/
-.eggs*/
-dist/
-build/
-*.dist-info/
-.installed.cfg
-.PATH
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-.coverage
-htmlcov/
-.coverage.*
-.DS_Store
-Thumbs.db
+```
+# Generated from file changes
+# Thrift generated files
+*.thrift~
+
+# Backup files
+*~
 ```
