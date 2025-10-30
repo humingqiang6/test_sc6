@@ -4,15 +4,52 @@
 *.swp
 *.swo
 
+# Logs
+*.log
+
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors/IDE
+.vscode/
+.idea/
 
-# Backup files
-*~
-.#*
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.sqlite
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Rust
+target/
+Cargo.lock
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
