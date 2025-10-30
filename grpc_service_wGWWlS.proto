@@ -1,0 +1,41 @@
+syntax = "proto3";
+
+package grpc_example;
+
+// Definição do serviço
+service Calculator {
+  rpc Add (AddRequest) returns (AddResponse);
+  rpc Multiply (MultiplyRequest) returns (MultiplyResponse);
+  rpc GetUserInfo (UserInfoRequest) returns (UserInfoResponse);
+}
+
+// Mensagens para a operação de adição
+message AddRequest {
+  int32 a = 1;
+  int32 b = 2;
+}
+
+message AddResponse {
+  int32 result = 1;
+}
+
+// Mensagens para a operação de multiplicação
+message MultiplyRequest {
+  int32 a = 1;
+  int32 b = 2;
+}
+
+message MultiplyResponse {
+  int32 result = 1;
+}
+
+// Mensagens para obter informações do usuário
+message UserInfoRequest {
+  string user_id = 1;
+}
+
+message UserInfoResponse {
+  string name = 1;
+  int32 age = 2;
+  string email = 3;
+}
