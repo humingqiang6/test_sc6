@@ -1,18 +1,15 @@
 ```
 # Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.a
+*.nimble
+*.nims
 *.so
 *.dll
 *.exe
 *.out
 
 # Dependencies
-*.m
-*.mat
-*.fig
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -23,8 +20,7 @@
 .vscode/
 .idea/
 
-# MATLAB specific
-*.fig
-*.mat
-*.mex*
+# System files
+.DS_Store
+Thumbs.db
 ```
