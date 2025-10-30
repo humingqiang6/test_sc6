@@ -1,0 +1,16 @@
+# Arquivo de configuração gerado pelo Chef
+# Template: config.erb
+
+server_name: <%= @server_name %>
+port: <%= @port %>
+environment: <%= @environment %>
+database_host: <%= @database_host %>
+database_port: <%= @database_port %>
+
+# Configurações adicionais
+debug_mode: <%= @debug_mode ? 'true' : 'false' %>
+max_connections: <%= @max_connections %>
+timeout: <%= @timeout %>
+
+# Usuário do sistema
+user: <%= @user %>
