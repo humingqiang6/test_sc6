@@ -1,13 +1,38 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.fsproj
+*.fsi
+*.fsx
+*.dll
+*.exe
+*.pdb
+*.cache
+*.bin
+*.obj
+
+# Dependencies
+packages/
+lib/
+bin/
+obj/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
+*.userprefs
+*.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
