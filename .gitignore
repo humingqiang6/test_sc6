@@ -1,1 +1,47 @@
-Nothing should be ignored based on the provided file changes. The added file `qUH5GgPMkqdc.lua` is a source code file that should be tracked in version control.
+```
+# VBA/Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.dsv
+
+# Python build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution and build artifacts
+dist/
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+```
