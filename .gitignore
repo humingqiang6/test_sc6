@@ -1,4 +1,17 @@
 ```
-# Chef-related
-chef_recipe_*.rb
+# Configuration files
+config_*.txt
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
