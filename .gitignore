@@ -1,21 +1,30 @@
 ```
 # Compiled and build artifacts
-*.ji
-*.o
-*.obj
+*.plc
+*.plx
 *.out
 
 # Dependencies
-julia-*/
-*.jl.cov
-*.jl.info
+cpan/
+lib/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
-.julia/
-.repl_history.jl
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
