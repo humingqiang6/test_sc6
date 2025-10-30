@@ -1,29 +1,11 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-zig-*/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+tmp.*
 
-# Editors
-.vscode/
-.idea/
+# Shell script backups
+*.sh~
 
-# Environment
-.env
-.env.local
-*.env.*
+# Logs
+*.log
 ```
