@@ -1,0 +1,12 @@
+name: random_crystal_app
+version: 0.1.0
+
+dependencies:
+  # Example dependency - you can add any shard you want to use
+  # some_shard:
+  #   github: user/repo
+  #   version: ~> x.x.x
+
+targets:
+  random_app:
+    main: src/*.cr
