@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 1200,
+    "categoria": "Electrónica"
+  },
+  {
+    "id": 2,
+    "nombre": "Teclado Mecánico",
+    "precio": 80,
+    "categoria": "Accesorios"
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor 4K",
+    "precio": 400,
+    "categoria": "Electrónica"
+  },
+  {
+    "id": 4,
+    "nombre": "Silla Ergonómica",
+    "precio": 250,
+    "categoria": "Muebles"
+  },
+  {
+    "id": 5,
+    "nombre": "Mouse Inalámbrico",
+    "precio": 30,
+    "categoria": "Accesorios"
+  }
+]
