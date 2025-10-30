@@ -1,1 +1,8 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is `family_facts.pl` which appears to be a source code file (Prolog file) and should not be ignored.
+```
+# Generated files
+generated_functions_js.js
+dynamic_functions_go.go
+dynamic_methods_gen.cr
+dynamic_methods_python.py
+dynamic_methods_ruby.rb
+```
