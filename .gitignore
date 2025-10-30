@@ -1,4 +1,1 @@
-```
-# PowerShell related
-*.ps1
-```
+Nothing should be ignored based on the provided file changes. The added file `todo_list_12345.md` is a markdown source file that should be tracked in version control.
