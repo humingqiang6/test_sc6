@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added files (`api_script.py` and `y99rsf9r3r.py`) are source code files that should be tracked in version control.
+```
+# Assembly build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
