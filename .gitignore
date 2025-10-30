@@ -1,37 +1,4 @@
 ```
-# Dart/Flutter
-.dart_tool/
-.dart_server/
-.ports
-.packages
-.pub/
-build/
-*.dart.js
-*.dart.js.deps
-*.dart.js.map
-*.g.dart
-*.freezed.dart
-*.g.part
-
-# Dependencies
-pubspec.lock
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# OS
-.DS_Store
-Thumbs.db
+# XML files
+*.xml
 ```
