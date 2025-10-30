@@ -1,1 +1,35 @@
-Nothing should be ignored based on the provided file changes. The added file `qUH5GgPMkqdc.lua` is a source code file that should be tracked in version control.
+```gitignore
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.mex
+*.o
+*.obj
+*.out
+
+# Dependencies
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
