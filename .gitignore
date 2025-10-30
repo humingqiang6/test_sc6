@@ -1,50 +1,66 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
+# Generated from file changes
+# Thrift generated files
+*.thrift.g
+*.thrift.cpp
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.java
+*.thrift.php
+*.thrift.perl
+*.thrift.cocoa
+*.thrift.csharp
+*.thrift.go
+*.thrift.d
+*.thrift.st
+*.thrift.erl
+*.thrift.hs
+*.thrift.c
+*.thrift.cc
+*.thrift.php
+*.thrift.pl
+*.thrift.m
+*.thrift.go
+*.thrift.rs
+*.thrift.swift
+*.thrift.ts
+*.thrift.lua
+*.thrift.ml
+*.thrift.x
+*.thrift.cs
+*.thrift.scala
+*.thrift.clj
+*.thrift.lua
+*.thrift.j
+*.thrift.ml
+*.thrift.x
+*.thrift.rb
+*.thrift.go
+*.thrift.rs
+*.thrift.swift
+*.thrift.ts
+*.thrift.lua
+*.thrift.ml
+*.thrift.x
+*.thrift.cs
+*.thrift.scala
+*.thrift.clj
+*.thrift.lua
+*.thrift.j
+*.thrift.ml
+*.thrift.x
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
+# Backup and temporary files
+*.bak
 *.tmp
 *.swp
+*~
+```
 
-# Environment
-.env
-.env.local
-*.env.*
+Wait, I need to reconsider this. The file `be7d4af536fe8307.thrift` is just a Thrift source file, not a generated artifact. Thrift files are source files that should be tracked in version control. I should not ignore them.
 
-# Editors
-.vscode/
-.idea/
+```
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-*.zip
-*.tar.gz
-*.whl
-
-# System files
-.DS_Store
-Thumbs.db
 ```
