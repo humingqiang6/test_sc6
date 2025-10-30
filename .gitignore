@@ -1,23 +1,15 @@
 ```
-# Compiled files
-*.mex*
+# Compiled and build artifacts
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
 *.out
 
-# MATLAB specific
-*.mat
-*.fig
-*.m~
-*~
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
-
-Wait, I need to reconsider. The added files are just `.m` files (MATLAB files), which are source code files, not build artifacts or temporary files. According to rule #6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
-
-Since `1ibodjdscc.m` and `mean_function.m` are both source code files (.m MATLAB files), no ignores are needed.
-
-(empty - output nothing)
