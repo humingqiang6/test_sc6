@@ -1,1 +1,15 @@
-Nothing to output - the change list contains only a single source file (loop_numbers_1761577727.f90) which is a Fortran source code file, and no build artifacts, dependencies, or temporary files that would require ignoring.
+```yaml
+# Configuration and YAML files
+*.yaml
+*.yml
+
+# But preserve the specific files that were added
+# 1cc8d9ace55b2e80.yaml
+# ingress-resource.yaml
+```
+
+Wait, I need to reconsider this. The files added are YAML configuration files, which are source/config files, not build artifacts or temporary files. According to rule #6, if the changes contain only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+The added files '1cc8d9ace55b2e80.yaml' and 'ingress-resource.yaml' are configuration files, not artifacts.
+
+(empty — output nothing)
