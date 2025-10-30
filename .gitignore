@@ -1,1 +1,5 @@
-Nothing to ignore - the added file 'knqdd0ie15.py' is a Python source file and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+zig-cache/
+*.zig-cache
+.DS_Store
+```
