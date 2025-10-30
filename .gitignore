@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'hiWHipIcUT.cs' is a source code file (.cs) which should not be added to .gitignore according to the rules.
+```
+# Swap data files
+swap_data_*.txt
+```
