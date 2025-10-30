@@ -1,17 +1,14 @@
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
+# Temporary and random script files
+*.sh.swp
+*.sh~
 *.tmp
-*.log
 
-# Editors
-.vscode/
-.idea/
+# Randomly generated files
+random_*.sh
 
-# Environment
-.env
-.env.local
-.env.*
+# Backup files
+*~
+*.bak
+*.backup
 ```
