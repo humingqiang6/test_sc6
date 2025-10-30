@@ -1,3 +1,25 @@
-Nothing should be ignored in this case, as the only added file is a Verilog source file (.v), which is source code that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list.
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
-(empty output)
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# PowerShell temp files
+tmp.*.ps1
+```
