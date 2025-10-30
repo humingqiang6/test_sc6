@@ -1,6 +1,5 @@
 ```
 # Compiled and build artifacts
-*.mex*
 *.o
 *.obj
 *.a
@@ -10,8 +9,9 @@
 *.out
 
 # Dependencies
-.m/
-matlab/
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
@@ -22,8 +22,7 @@ matlab/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
