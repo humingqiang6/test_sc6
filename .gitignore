@@ -1,1 +1,4 @@
-(empty)
+```gitignore
+# PowerShell files
+*.ps1
+```
