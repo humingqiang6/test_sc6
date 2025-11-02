@@ -1,8 +1,67 @@
 ```
-# R-specific ignores
-*.rds
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
+# Compiled and build artifacts
+*.fsx
+*.fsi
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+*.pyc
+*.class
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+paket-files/
+packages/
+lib/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.~
+*~
+
+# Environment
+.env
+.env.local
+.env.*
+.envrc
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Build and distribution
+dist/
+build/
+out/
+release/
+debug/
+coverage/
+htmlcov/
+.coverage
 ```
