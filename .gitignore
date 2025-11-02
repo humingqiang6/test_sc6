@@ -1,51 +1,99 @@
-```
-# Environment and config files
-.env
-.env.local
-*.env.*
+```yaml
+# Configuration files
+*.yml
+*.yaml
 
-# Logs and temporary files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors and IDEs
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Dependencies and build artifacts
-node_modules/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
 venv/
 .venv/
-__pycache__/
-.mypy_cache/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
 .pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
 dist/
 build/
+*.egg
+*.egg-info/
+.installed.cfg
+*.egg-info/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.nuxt
+.next
+public/
+coverage/
+.nyc_output/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.tar.gz
 target/
 .gradle/
+build/
 
-# Compiled files
-*.pyc
-*.class
+# C/C++
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
 
-# Compressed files
+# Rust
+*.so
+*.dylib
+*.dSYM/
+target/
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+.coverage
+Gemfile.lock
+
+# Compression
 *.zip
 *.gz
 *.tar
@@ -68,4 +116,33 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Authentication
+.id_rsa
+.id_rsa.pub
+
+# Secrets
+secrets/
+*.key
+*.pem
+*.crt
+*.cert
+
+# IDE
+.vs/
+*.swp
+*.swo
+*~
 ```
