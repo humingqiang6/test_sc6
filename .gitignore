@@ -1,13 +1,4 @@
-```bash
-# Temporary shell scripts
-*.sh~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
+```
+# Compiled and build artifacts
+*.cr
 ```
