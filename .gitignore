@@ -1,8 +1,4 @@
 ```
-# PowerShell script files (if they are temporary/build artifacts)
-*.ps1
-
-# If these are temporary files, ignore them
-049c693f32a7e2c8.ps1
-96f7bedc9880c33f.ps1
+# XML files
+*.xml
 ```
