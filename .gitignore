@@ -1,11 +1,13 @@
 ```
 # Compiled and build artifacts
-*.solc
-*.bin
-*.abi
-*.json
+*.pyc
+__pycache__/
+*.o
+*.obj
 
 # Dependencies
+.venv/
+venv/
 node_modules/
 
 # Logs and temp files
@@ -16,21 +18,9 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# Coverage and test reports
-coverage/
-htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
-
-# Build directories
-build/
-dist/
-target/
 ```
