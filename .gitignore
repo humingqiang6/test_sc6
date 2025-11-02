@@ -1,4 +1,15 @@
 ```
-# Configuration files
-*.toml
+# PowerShell temp files
+*.ps1
+!*.ps1  # Don't ignore .ps1 files since they appear to be source code
+
+# If these are random/temporary files, we could ignore them specifically
+date_time_output_*.ps1
+dmHBv22N5q.ps1
+```
+
+Wait, I need to reconsider. The files appear to be PowerShell scripts (.ps1) which are source code files. Following rule #7, I should not ignore source code files unless they are clearly generated or sensitive. Since these appear to be regular PowerShell scripts, they should not be in .gitignore.
+
+```
+
 ```
