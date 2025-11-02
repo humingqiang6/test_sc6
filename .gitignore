@@ -1,1 +1,38 @@
-Nothing should be ignored based on the provided file changes. The added file `user_interface_78945.ts` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+.cargo/
+zig-cache/
+julia-*/
+zig*/
+```
