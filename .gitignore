@@ -1,13 +1,16 @@
 ```
-# Environment
-.env
-.env.local
-.env.*
+# Script files
+*.sh
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
@@ -15,27 +18,19 @@
 
 # Dependencies
 node_modules/
-venv/
 .venv/
+venv/
 __pycache__/
-*.egg-info/
+.mypy_cache/
+.pytest_cache/
 dist/
 build/
 target/
 .gradle/
-.cargo/
-.pip/
-.mypy_cache/
-.pytest_cache/
-.nyc_output/
-coverage/
-htmlcov/
 
 # System files
 .DS_Store
 Thumbs.db
-*.swp
-*.swo
 
 # Compiled files
 *.pyc
@@ -47,6 +42,11 @@ Thumbs.db
 *.a
 *.obj
 *.out
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
