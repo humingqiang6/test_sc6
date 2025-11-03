@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing to ignore - the added file 'factorial_method.rb' is a source code file and should not be ignored.
