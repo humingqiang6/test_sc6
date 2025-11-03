@@ -2,29 +2,34 @@
 # Compiled and build artifacts
 *.plc
 *.plx
-*.o
-*.obj
-*.out
+*.pmc
 
 # Dependencies
+cpan/
 lib/
-*.so
-*.dll
-*.a
+blib/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
