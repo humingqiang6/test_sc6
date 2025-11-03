@@ -1,0 +1,4 @@
+Exceção capturada: Esta é uma exceção lançada intencionalmente!
+StackTrace:
+java.lang.IllegalArgumentException: Esta é uma exceção lançada intencionalmente!
+	at ExceptionAndFileWriter.main(ExceptionAndFileWriter.java:10)
