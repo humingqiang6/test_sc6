@@ -1,25 +1,20 @@
 ```
 # Compiled and build artifacts
-*.mex*
-*.obj
-*.o
-*.out
-
+*.Rproj.user/
+*.Rhistory
+*.RData
 # Dependencies
-octave-workspace/
-*.mat
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
+.Rprofile
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Logs and temp files
+*.log
+*.tmp
 ```
