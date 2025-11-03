@@ -1,1 +1,31 @@
-Nothing should be ignored in this case, as the added files are Python source code files (.py) which are source files and should be tracked in version control.
+```
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile.swp
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.Rpackages/
+renv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.Renviron
+.Rprofile
+
+# Editors
+.Rproj
+```
