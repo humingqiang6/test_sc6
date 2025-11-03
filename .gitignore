@@ -1,21 +1,25 @@
 ```
-# Temp files
-*.tmp
-*.swp
-*.swo
+# Solidity build artifacts
+*.sol.js
+*.sol.json
+*.abi
+*.bin
+*.hex
+build/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Dependencies
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
 
 # Editors
 .vscode/
 .idea/
 
-# Temp filename
-temp_filename.txt
+# Environment
+.env
+.env.local
+*.env.*
 ```
