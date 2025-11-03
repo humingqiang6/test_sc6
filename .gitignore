@@ -1,29 +1,34 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs and temp files
+# Compiled and build artifacts
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-.env.*
+# Simulation and build outputs
+test_*.v
+*.out
+*.bin
+*.hex
 
-# Editors
-.vscode/
-.idea/
-
-# Build artifacts
+# Dependencies and build directories
 build/
 dist/
-target/
+lib/
+obj/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
