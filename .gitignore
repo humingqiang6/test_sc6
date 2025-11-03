@@ -1,11 +1,1 @@
-```
-# Julia installation
-julia-*/
-
-# Compressed files
-*.tar.gz
-
-# System files
-.DS_Store
-Thumbs.db
-```
+Nothing to output - the added files are both Python source files (.py) which should not be ignored according to the rules.
