@@ -1,14 +1,4 @@
 ```
-# Temporary and random script files
-*.sh.swp
-*.sh~
-*.tmp
-
-# Randomly generated files
-random_*.sh
-
-# Backup files
-*~
-*.bak
-*.backup
+# Compiled files
+*.class
 ```
