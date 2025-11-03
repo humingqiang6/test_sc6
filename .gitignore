@@ -1,25 +1,8 @@
 ```
-# Backup files
-*.bak
-
-# Temporary and generated files
+# Temp files
 *.tmp
-*.swp
-*.swo
+temp_*.txt
 
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Compiled files
+*.fs
 ```
