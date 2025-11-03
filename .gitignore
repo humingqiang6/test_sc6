@@ -1,8 +1,1 @@
-```
-# R-specific ignores
-*.rds
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-```
+Nothing to output - the change list contains only a source/config file (.hcl) and no build artifacts, dependencies, or temp files that need to be ignored.
