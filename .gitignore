@@ -1,15 +1,15 @@
-```yaml
-# Configuration and YAML files
-*.yaml
-*.yml
-
-# But preserve the specific files that were added
-# 1cc8d9ace55b2e80.yaml
-# ingress-resource.yaml
 ```
-
-Wait, I need to reconsider this. The files added are YAML configuration files, which are source/config files, not build artifacts or temporary files. According to rule #6, if the changes contain only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
-
-The added files '1cc8d9ace55b2e80.yaml' and 'ingress-resource.yaml' are configuration files, not artifacts.
-
-(empty — output nothing)
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
