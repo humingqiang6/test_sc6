@@ -1,1 +1,1 @@
-Nothing should be ignored since the added file `update_salary_query.sql` is a source code file (SQL file) and no build artifacts, dependencies, or temporary files are present in the changes.
+*.thrift
