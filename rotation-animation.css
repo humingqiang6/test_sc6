@@ -1,0 +1,81 @@
+/* 旋转动画实现 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用旋转动画的元素 */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 可选：添加一些样式使元素更美观 */
+.rotating-element::before {
+  content: "↻";
+  font-size: 40px;
+  color: white;
+}
+
+/* 更多旋转动画示例 */
+@keyframes rotate-scale {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+.rotating-scale-element {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  margin: 50px auto;
+  animation: rotate-scale 3s ease-in-out infinite;
+}
+
+/* 旋转加颜色变化 */
+@keyframes rotate-color {
+  0% {
+    transform: rotate(0deg);
+    background-color: #f39c12;
+  }
+  25% {
+    transform: rotate(90deg);
+    background-color: #9b59b6;
+  }
+  50% {
+    transform: rotate(180deg);
+    background-color: #1abc9c;
+  }
+  75% {
+    transform: rotate(270deg);
+    background-color: #34495e;
+  }
+  100% {
+    transform: rotate(360deg);
+    background-color: #f39c12;
+  }
+}
+
+.rotating-color-element {
+  width: 70px;
+  height: 70px;
+  background-color: #f39c12;
+  margin: 50px auto;
+  animation: rotate-color 4s linear infinite;
+}
