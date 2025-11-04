@@ -1,4 +1,8 @@
 ```
-# API response files
-api_response*.json
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
 ```
