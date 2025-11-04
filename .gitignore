@@ -1,36 +1,33 @@
 ```
-# VBA and Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
-*.xlam
-*.xla
+# TypeScript/JavaScript build artifacts
+*.tsbuildinfo
+*.js
+*.map
 
-# Temporary files
-*.tmp
-*.temp
-~$*
+# Dependencies
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution and build directories
+dist/
+build/
+target/
 ```
