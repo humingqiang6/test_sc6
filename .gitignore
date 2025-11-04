@@ -1,18 +1,21 @@
-```yml
-# Configuration files
-*.yml
-*.yaml
-
-# Ansible specific
-*.retry
-*.log
-
-# Backup files
-*~
-*.bak
-*.backup
-
+```
 # Temporary files
 *.tmp
-*.temp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Configuration backup
+kbh7m46w2z.toml
 ```
