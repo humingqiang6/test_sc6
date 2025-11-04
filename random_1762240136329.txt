@@ -1,0 +1,1 @@
+Groovy version 3.0 supports string interpolation
