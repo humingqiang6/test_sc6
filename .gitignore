@@ -1,48 +1,5 @@
-```
-# Environment
-.env
-.env.local
-*.env.*
+(date-formatter.pipe.ts is a source file, so no .gitignore content needed)
 
-# Logs
-*.log
+```ts
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts
-dist/
-build/
-target/
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-
-# System
-.DS_Store
-Thumbs.db
-*.tmp
 ```
