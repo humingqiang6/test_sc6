@@ -1,1 +1,30 @@
-Nothing to output - the added file 'sumFunction_12345.js' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.pod
+*.al
+*.t
+*.cgi
+
+# Dependencies
+lib/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
