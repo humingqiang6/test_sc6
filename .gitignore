@@ -1,1 +1,5 @@
-(circle_area_qRfVp4.lua is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# GraphQL schema files - auto-generated
+*.graphql
+!schema.graphql
+```
