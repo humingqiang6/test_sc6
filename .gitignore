@@ -1,1 +1,451 @@
-Nothing should be ignored since the added file '389b3f72f95a.f90' is a source code file (.f90 is a Fortran source file extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+# Examples
+ebin/
+*.beam
+*.app
+
+# Dependencies
+deps/
+_build/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+cover/
+.coverage
+
+# Tests
+test/fixtures/
+
+# Compile artifacts
+*.ez
+*.so
+*.o
+*.obj
+
+# Temporary files
+*.tmp
+*.temp
+
+# Documentation
+doc/
+_doc/
+
+# Packages
+*.tar.gz
+*.zip
+*.tar
+*.tgz
+*.tbz2
+*.txz
+*.jar
+*.war
+*.ear
+
+# Build tools
+rebar3
+erl_crash.dump
+
+# Elixir specific
+mix/
+*.ez
+.erlang.cookie
+.rebar/
+.rebar3/
+
+# Phoenix specific (if Phoenix project)
+priv/static/
+*.ez
+
+# Dialyzer
+.plt
+dialyzer/
+
+# Credo
+.credo.exs
+
+# Formatter
+.formatter.exs
+
+# Release
+rel/
+*.tar
+*.tar.gz
+
+# Logger
+log/
+
+# Backup
+*~
+*.bak
+*.swp
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Images (not ignored as per instructions)
+# *.png
+# *.jpg
+# *.jpeg
+# *.bmp
+# *.gif
+# *.webm
+
+# Videos
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.mkv
+
+# Audio
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.aac
+
+# Documents
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+
+# Fonts
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.tox/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.nox/
+.pyre/
+.pytype/
+.ide/
+.vscode/
+.atom/
+.sublime-project
+.sublime-workspace
+.project
+.classpath
+.settings/
+nbproject/
+nbactions.xml
+build/
+target/
+.gradle/
+.gradle/
+.gradle-wrapper/
+.gradle-wrapper.properties
+node_modules/
+node_modules/
+julia-*/
+zig*/
+.yarn-cache/
+.yarn/
+.yarnrc
+.bower-cache/
+.bower-registry/
+.bower-tmp/
+bower_components/
+.jscsrc
+.jshintignore
+.jshintrc
+.editorconfig
+.eslintignore
+.eslintrc
+.stylelintrc
+.prettierrc
+.prettierignore
+.gitattributes
+.gitignore
+.gitmodules
+.gitreview
+.travis.yml
+.circleci/
+.appveyor.yml
+.codeclimate.yml
+.codacy-coverage.yml
+.coveralls.yml
+.drone.yml
+.sass-cache/
+sass-cache/
+.tmp/
+temp/
+.cache/
+.DS_Store
+ehthumbs.db
+Thumbs.db
+desktop.ini
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+*.log
+*.out
+*.pid
+*.seed
+*.lock
+*.csv
+*.tsv
+*.xml
+*.yaml
+*.yml
+*.json
+*.toml
+*.cfg
+*.ini
+*.conf
+*.properties
+*.env
+*.env.local
+*.env.*
+*.secret
+*.key
+*.pem
+*.crt
+*.cert
+*.der
+*.p12
+*.pfx
+*.p7b
+*.p7r
+*.spc
+*.sst
+*.csr
+*.pem
+*.pub
+*.gpg
+*.asc
+*.sig
+*.signature
+*.pgp
+*.key
+*.password
+*.pwd
+*.token
+*.auth
+*.session
+*.cookie
+*.cache
+*.tmp
+*.temp
+*.log
+*.out
+*.pid
+*.seed
+*.lock
+*.csv
+*.tsv
+*.xml
+*.yaml
+*.yml
+*.json
+*.toml
+*.cfg
+*.ini
+*.conf
+*.properties
+*.env
+*.env.local
+*.env.*
+*.secret
+*.key
+*.pem
+*.crt
+*.cert
+*.der
+*.p12
+*.pfx
+*.p7b
+*.p7r
+*.spc
+*.sst
+*.csr
+*.pem
+*.pub
+*.gpg
+*.asc
+*.sig
+*.signature
+*.pgp
+*.key
+*.password
+*.pwd
+*.token
+*.auth
+*.session
+*.cookie
+
+# Elixir specific additions
+*.ez
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+*.dump
+*.plt
+*.imports
+*.export
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+*.dump
+*.plt
+*.imports
+*.export
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+*.dump
+*.plt
+*.imports
+*.export
+
+# Mix
+mix.lock
+.deps
+_build/
+deps/
+ebin/
+
+# Phoenix
+priv/repo/seeds.exs
+dev.db
+dev.db-journal
+prod.secret.exs
+test.db
+test.db-journal
+
+# Logger
+logs/
+*.log
+
+# Compile logger
+compile_logger.ex
+
+# Release
+rel/
+*.tar
+*.tar.gz
+
+# Test
+test/fixtures/
+test/support/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Dialyzer
+.plt
+dialyzer/
+
+# Credo
+.credo.exs
+
+# Formatter
+.formatter.exs
+
+# Archive
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
