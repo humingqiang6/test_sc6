@@ -1,1 +1,1 @@
-Nothing to output - the added file `hello_rust_program.rs` is a source code file and should not be ignored.
+Nothing needs to be added to .gitignore since only a single HTML file (`menu-navegacion.html`) was added, which is a source code file and not a build artifact, dependency, or temporary file.
