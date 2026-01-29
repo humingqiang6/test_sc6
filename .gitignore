@@ -1,4 +1,1 @@
-```
-# PowerShell output files
-*.ps1
-```
+Nothing should be ignored since only Python source files (.py) were added.
