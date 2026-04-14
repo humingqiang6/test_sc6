@@ -1,7 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-main
-```
+Nothing needs to be added to .gitignore since the changes only include Lua source files (.lua) which are legitimate source code files that should not be ignored.
