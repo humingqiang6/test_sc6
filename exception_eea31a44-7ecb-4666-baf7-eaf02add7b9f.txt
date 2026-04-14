@@ -1,0 +1,7 @@
+Arquivo de log de exceção
+Nome do arquivo: exception_eea31a44-7ecb-4666-baf7-eaf02add7b9f.txt
+Data: Tue Apr 14 15:05:45 UTC 2026
+=================================
+
+java.lang.IllegalArgumentException: Esta é uma exceção de exemplo!
+	at ExceptionHandler.main(ExceptionHandler.java:10)
