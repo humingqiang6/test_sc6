@@ -1,0 +1,43 @@
+{
+  "pedido": {
+    "id": "PED-2024-001",
+    "data": "2024-01-15T10:30:00Z",
+    "cliente": {
+      "nome": "João Silva",
+      "email": "joao.silva@email.com",
+      "endereco": {
+        "rua": "Rua das Flores, 123",
+        "cidade": "São Paulo",
+        "estado": "SP",
+        "cep": "01234-567"
+      }
+    },
+    "itens": [
+      {
+        "produto": "Notebook Gamer",
+        "quantidade": 1,
+        "preco_unitario": 4500.00,
+        "subtotal": 4500.00
+      },
+      {
+        "produto": "Mouse Wireless",
+        "quantidade": 2,
+        "preco_unitario": 89.90,
+        "subtotal": 179.80
+      },
+      {
+        "produto": "Teclado Mecânico",
+        "quantidade": 1,
+        "preco_unitario": 299.90,
+        "subtotal": 299.90
+      }
+    ],
+    "pagamento": {
+      "metodo": "cartao_credito",
+      "parcelas": 3,
+      "status": "aprovado"
+    },
+    "total": 4979.70,
+    "observacoes": "Entregar após as 18h"
+  }
+}
